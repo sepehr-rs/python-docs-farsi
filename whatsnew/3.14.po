@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.14\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 04:04+0000\n"
+"POT-Creation-Date: 2026-12-12 04:04+0000\n"
 "PO-Revision-Date: 2026-09-13 16:38+0330\n"
 "Last-Translator: Sepehr Rasouli <sepehrrasouli06@gmail.com>, 2026\n"
 "Language-Team: none\n"
@@ -3667,4 +3667,12 @@ msgid "Notable changes in 3.14.11"
 msgstr "تغییرات قابل توجه در 3.14.1"
 
 msgid ":c:func:`Py_INCREF`, :c:func:`Py_XINCREF`, :c:func:`Py_DECREF` and :c:func:`Py_XDECREF` are now implemented as function calls on all limited C API versions.  Previously, they were only implemented as function calls on the limited C API version 3.12 or newer. Patch by Victor Stinner: (Contributed by Victor Stinner in :gh:`158401`.)"
+msgstr ""
+
+#, fuzzy
+#| msgid "Notable changes in 3.14.1"
+msgid "Notable changes in 3.14.12"
+msgstr "تغییرات قابل توجه در 3.14.1"
+
+msgid "Add a :option:`--with-build-details-suffix` configure flag to allow Linux distributions that co-install multiple versions of Python in the same tree to avoid ``build-details.json`` clashes. (Contributed by Stefano Rivera in :gh:`131372`.)"
 msgstr ""
